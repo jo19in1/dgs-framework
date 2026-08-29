@@ -1,0 +1,4 @@
+{
+  "name": "dgs-framework",
+  "install": "bash .cursor/install.sh"
+}
